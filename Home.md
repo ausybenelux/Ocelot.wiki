@@ -1,6 +1,6 @@
 Welcome to the Ocelot wiki!
 
-* Requirements
+* [Requirements](requirements)
 * Installation
 * Extra information
 * Structure
