@@ -1,4 +1,3 @@
-***
 # Welcome to the Ocelot wiki! 
 -- **VERSION 0.2.1** -- 
 ***
